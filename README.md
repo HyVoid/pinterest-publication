@@ -18,8 +18,11 @@ pinterest-publication/
 ├── why-didnt-your-cash-curve-change/
 │   ├── 01.jpeg … 10.jpeg
 │   └── visual_assets_34.md
-└── can-you-reuse-the-same-assembly-for-every-construction-tender/
-    ├── 01.jpeg … 07.jpeg
+├── can-you-reuse-the-same-assembly-for-every-construction-tender/
+│   ├── 01.jpeg … 07.jpeg
+│   └── visual_assets_34.md
+└── what-is-an-assembly-in-construction-estimating/
+    ├── 01.jpeg … 06.jpeg
     └── visual_assets_34.md
 ```
 
