@@ -24,12 +24,12 @@
 | --- | --- |
 | 图片目录 | 本地 `34/` ↔ 仓库 `why-do-you-still-not-know-if-a-job-was-profitable/`（同名文件一一对应） |
 | 数量 / 规格 | 10 张，1728×2304（3:4 竖版），JPEG，约 1.7–2.0 MB/张 |
-| 版式特征 | THESEUS WORKSHOP · BRAND JOURNAL 信笺版式：左上圆标 + 右上角 `KF-0n — 主题角标`（编号带连字符，如 `KF-01`）；图内主标题上方另有全大写眉题（如 INTRO — THE CLOSEOUT PARADOX）。10 张与正文 KF-01–KF-10 图位逐一对应。 |
+| 版式特征 | THESEUS WORKSHOP · BRAND JOURNAL 信笺版式：左上圆标 + 右上角 `KF-0n — 主题角标`（编号带连字符，如 `KF-01`）；除 `01.jpeg` 外，主标题上方另有全大写眉题（如 WHY COST RECORDS FAIL TO CONNECT）。10 张与正文 KF-01–KF-10 图位逐一对应。 |
 | 发布仓库 | https://github.com/HyVoid/pinterest-publication → `why-do-you-still-not-know-if-a-job-was-profitable/` |
 | 图片直链 | `https://raw.githubusercontent.com/HyVoid/pinterest-publication/main/why-do-you-still-not-know-if-a-job-was-profitable/<nn>.jpeg` |
 | 文件命名 | 本地 `34/` 与仓库同名，均按**博客插入顺序**重命名为 `01.jpeg`…`10.jpeg`（`01` 为正文最先出现的一张） |
 | 覆盖情况 | 无。正文 10 张图（KF-01 至 KF-10）全部有对应 pin，pin 右上角编号与插入顺序一致（即 01–10）。 |
-| 备注 | 本批 10 张均为唯一文件，无重复副本。`04.jpeg`（KF-04，JOB-2027-001 基准）同时是博客 frontmatter 的 coverImage（`hideCoverInArticle` 为 true，文首不重复展示，正文第 4 张图处正常出现）。本地草稿 `why_do_you_still_not_know_if_a_job_was_profitable.md` 仅标了 6 处 Visual Asset 占位，已发布正文为 10 张图，本文档以已发布正文的插入位置为准。文章目录根下的 `kf-1.jpeg`…`kf-10.jpeg` 是博客侧原始截图，与 `34/` 的 pin 无关，未上传。 |
+| 备注 | 本批 10 张均为唯一文件，无重复副本。`01.jpeg` 为 2027-01-01 重新导出的版本（画面内容不变，去掉了眉题行，体积约 0.5 MB），已覆盖仓库旧版。`04.jpeg`（KF-04，JOB-2027-001 基准）同时是博客 frontmatter 的 coverImage（`hideCoverInArticle` 为 true，文首不重复展示，正文第 4 张图处正常出现）。本地草稿 `why_do_you_still_not_know_if_a_job_was_profitable.md` 仅标了 6 处 Visual Asset 占位，已发布正文为 10 张图，本文档以已发布正文的插入位置为准。文章目录根下的 `kf-1.jpeg`…`kf-10.jpeg` 是博客侧原始截图，与 `34/` 的 pin 无关，未上传。 |
 
 ## 2. 资产清单（按博客插入顺序）
 
@@ -56,7 +56,7 @@
 | --- | --- |
 | 仓库直链 | `https://raw.githubusercontent.com/HyVoid/pinterest-publication/main/why-do-you-still-not-know-if-a-job-was-profitable/01.jpeg` |
 | 本地源文件 | `34/01.jpeg` |
-| 图内角标 | 右上角 `KF-01 — The Closeout Paradox`；眉题 `INTRO — THE CLOSEOUT PARADOX` |
+| 图内角标 | 右上角 `KF-01 — The Closeout Paradox`；此版已去掉主标题上方的眉题行，分隔线下直接是主标题 |
 | 博客插入位置 | 文首引言「INTRO — The Closeout Paradox」的 Scope Note 之后，第 1 节之前 |
 | 锚点句（插入点前文） | “**Scope Note:** This walkthrough focuses on job-level revenue, estimated direct cost, actual direct cost (Labor and Material), Estimate vs. Actual variance, and historical profitability comparisons. Complex revenue recognition, accounts receivable, cash flow timing, full company overhead allocation, tax profit, and real-time crew scheduling are adjacent topics handled separately.” |
 | 对应正文图 | `/images/posts/why-do-you-still-not-know-if-a-job-was-profitable/closeout-paradox-unverified-job-profitability.webp` |
