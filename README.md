@@ -21,8 +21,11 @@ pinterest-publication/
 ├── can-you-reuse-the-same-assembly-for-every-construction-tender/
 │   ├── 01.jpeg … 07.jpeg
 │   └── visual_assets_34.md
-└── what-is-an-assembly-in-construction-estimating/
-    ├── 01.jpeg … 06.jpeg
+├── what-is-an-assembly-in-construction-estimating/
+│   ├── 01.jpeg … 06.jpeg
+│   └── visual_assets_34.md
+└── why-cant-you-reuse-your-previous-construction-estimates/
+    ├── 01.jpeg … 07.jpeg
     └── visual_assets_34.md
 ```
 
