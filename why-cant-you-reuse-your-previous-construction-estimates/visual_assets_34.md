@@ -9,7 +9,7 @@
 | 字段 | 值 |
 | --- | --- |
 | slug | `why-cant-you-reuse-your-previous-construction-estimates` |
-| 正文 URL | https://theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates |
+| 正文 URL | https://blog.theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates |
 | title | Why Can't You Reuse Your Previous Construction Estimates? |
 | seoTitle | Why Can't You Reuse Old Estimates? \| Theseus Workshop |
 | seoDescription | A previous estimate records one project's assumptions, dated prices, and commercial choices. Learn what to extract and what to re-verify before reusing it. |
@@ -65,7 +65,7 @@
 - **Pin title**（49 字符，上限 100）：The Copy-Paste Shortcut: Old Estimate, New Tender
 - **Pin description**（350 字符，上限 500）：Copy the old BOQ line, swap in the new 1,000 m² quantity, spot-check a few rates, carry the total into the bid. It saves data-entry time and produces a believable number in minutes. But is that number the actual cost of the work, or the cost of an old project? A copied historical estimate carries unverified assumptions straight into the new tender.
 - **Alt text**：Five-step copy-paste estimating shortcut from finding a matching BOQ item and copying the previous cost breakdown to replacing the quantity at 1,000 square metres, updating a few prices and carrying the total into a new bid.
-- **目标链接**：https://theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
 - **话题标签**：#ConstructionEstimating #BOQ #TenderEstimating #HistoricalEstimates
 
 ### 2. `02.jpeg` — Six Layers Behind Every Estimate
@@ -86,7 +86,7 @@
 - **Pin title**（32 字符，上限 100）：Six Layers Behind Every Estimate
 - **Pin description**（360 字符，上限 500）：A unit rate is an output, not a standalone fact. Six layers stack up inside every historical price: scope and specification, quantity and measurement, resource composition, consumption and productivity, cost rates, and commercial allowances. By the time the number reaches the summary sheet, all six are baked together — which is why copying it copies all six.
 - **Alt text**：Six stacked layers from scope and specification down to commercial allowances converging into a single final estimate price box.
-- **目标链接**：https://theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
 - **话题标签**：#ConstructionEstimating #BOQ #EstimatingPractice #HistoricalEstimates
 
 ### 3. `03.jpeg` — Same BOQ Description, Different Cost Reality: Concrete Slab
@@ -107,7 +107,7 @@
 - **Pin title**（59 字符，上限 100）：Same BOQ Description, Different Cost Reality: Concrete Slab
 - **Pin description**（362 字符，上限 500）：Two tenders can both read Concrete Slab on the BOQ line and still differ on slab thickness (150 mm vs 200 mm), site access, construction method and labour productivity. Those differences ripple through materials, labour, equipment and subcontracts. A matching description helps you find a historical reference — it does not prove the old cost structure is valid.
 - **Alt text**：Comparison matrix of Previous Project and New Project sharing a Concrete Slab description but differing in thickness, access, method and productivity, with differences propagating to materials, labour, equipment and subcontracts.
-- **目标链接**：https://theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
 - **话题标签**：#ConstructionEstimating #BOQ #ConcreteWorks #HistoricalEstimates
 
 ### 4. `04.jpeg` — Why Old Estimate Files Resist Reuse: Four Data Types
@@ -128,7 +128,7 @@
 - **Pin title**（52 字符，上限 100）：Why Old Estimate Files Resist Reuse: Four Data Types
 - **Pin description**（383 字符，上限 500）：Historical estimates fail to reuse for a structural reason: four kinds of data with different lifespans are welded into one flat spreadsheet. Reusable logic can be kept; project assumptions must be verified; time-sensitive rates must be refreshed against current market; commercial decisions must be re-assessed against risk appetite. Separate what stays valid from what must change.
 - **Alt text**：A saved historical estimate file splitting into four governance buckets: reusable logic to keep, project assumptions to verify, time-sensitive data to update, and commercial decisions to re-assess.
-- **目标链接**：https://theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
 - **话题标签**：#ConstructionEstimating #BOQ #EstimatingGovernance #HistoricalEstimates
 
 ### 5. `05.jpeg` — What to Extract From Old Estimates: Six Reusable Assets
@@ -149,7 +149,7 @@
 - **Pin title**（55 字符，上限 100）：What to Extract From Old Estimates: Six Reusable Assets
 - **Pin description**（373 字符，上限 500）：Stop keeping old bids as one flat file. Extract six assets: assembly structure, consumption basis, productivity benchmark, cost code mapping, dated cost records and historical performance data. Each updates on its own schedule — refresh dated cost records without disturbing the assembly structure. And remember benchmarks are context-bound references, not fixed constants.
 - **Alt text**：Two-column extraction map linking six inputs inside an old estimate to six reusable estimating assets: assembly structure, consumption basis, productivity benchmark, cost code mapping, dated cost records and historical performance data.
-- **目标链接**：https://theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
 - **话题标签**：#ConstructionEstimating #BOQ #CostLibrary #EstimatingAssemblies
 
 ### 6. `06.jpeg` — Build the Next Estimate From Structured Knowledge: Six Steps
@@ -170,7 +170,7 @@
 - **Pin title**（60 字符，上限 100）：Build the Next Estimate From Structured Knowledge: Six Steps
 - **Pin description**（364 字符，上限 500）：Replace the five-step copy-paste shortcut with six steps in three phases. Define the new tender from its own BOQ. Reuse structured knowledge: map tender items to internal cost codes, then select the assembly. Inject current reality: reassess scope and productivity, apply today's rates, risk and margin. The output is a transparent estimate built for this project.
 - **Alt text**：Six-step workflow in three phases from New Tender BOQ through tender mapping, assembly selection, project reassessment and current cost update to a new tender estimate.
-- **目标链接**：https://theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
 - **话题标签**：#ConstructionEstimating #BOQ #TenderEstimating #EstimatingAssemblies
 
 ### 7. `07.jpeg` — Every Completed Project Should Improve the Next Bid
@@ -191,7 +191,7 @@
 - **Pin title**（51 字符，上限 100）：Every Completed Project Should Improve the Next Bid
 - **Pin description**（379 字符，上限 500）：A completed tender should not become another archived spreadsheet. Run a closed loop: document the assumptions behind the estimate, capture actual consumption, output and costs during construction, compare estimate against field reality, then improve assembly structures, consumption basis, productivity benchmarks and dated cost records. Reuse the knowledge, update the context.
 - **Alt text**：Four-stage closed-loop diagram of Estimate, Execute, Compare and Improve circling a central verified estimating knowledge library.
-- **目标链接**：https://theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-cant-you-reuse-your-previous-construction-estimates
 - **话题标签**：#ConstructionEstimating #BOQ #EstimatingKnowledge #TenderEstimating
 
 ---

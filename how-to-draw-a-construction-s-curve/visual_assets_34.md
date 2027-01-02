@@ -9,7 +9,7 @@
 | 字段 | 值 |
 | --- | --- |
 | slug | `how-to-draw-a-construction-s-curve` |
-| 正文 URL | https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve |
+| 正文 URL | https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve |
 | title | How to Draw a Construction S-Curve: Building a Planned Value Curve From Project Progress Data |
 | seoTitle | How to Draw a Construction S-Curve \| Theseus Workshop |
 | seoDescription | Learn how to build a budget-allocated construction S-curve that compares Planned Value with actual progress value, using an eight-week project example. |
@@ -66,7 +66,7 @@
 - **Pin title**（54 字符，上限 100）：How to Draw a Construction S-Curve: Planned vs. Actual
 - **Pin description**（315 字符，上限 500）：An S-curve puts planned value and actual progress on one budget yardstick. Weight three work packages (25% / 50% / 25%), accumulate each reporting week, then plot both series point to point: by Week 8 the baseline reaches 100% while actual progress sits at 76%. A 24-point gap to open a conversation, not a verdict.
 - **Alt text**：Infographic pin titled How to Draw a Project S-Curve, with three method cards for weighted work packages, cumulative running totals and planned-versus-actual gaps above an eight-week S-curve ending at 100% planned and 76% actual.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #PlannedValue #ConstructionManagement
 
 ### 2. `02.jpeg` — What an S-Curve Shows: Axes and a Cumulative Point
@@ -87,7 +87,7 @@
 - **Pin title**（50 字符，上限 100）：What an S-Curve Shows: Axes and a Cumulative Point
 - **Pin description**（325 字符，上限 500）：Y-axis: cumulative progress from 0% to 100%. X-axis: reporting weeks, divided into equal periods. Each dot is a running total, not a weekly increment — the Week 4 point of 35% already contains Weeks 1, 2, 3 and 4. Read every point as the whole project to that date; that is why the curve starts flat, steepens, then flattens.
 - **Alt text**：Diagram explaining S-curve structure with the Y-axis as cumulative project progress in percent and the X-axis as reporting weeks, highlighting a Week 4 sample data point at 35% cumulative progress.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #PlannedValue #ConstructionManagement
 
 ### 3. `03.jpeg` — Break the Budget into Work Packages: 25 / 50 / 25
@@ -108,7 +108,7 @@
 - **Pin title**（49 字符，上限 100）：Break the Budget into Work Packages: 25 / 50 / 25
 - **Pin description**（323 字符，上限 500）：Overall progress is not a task count. Split the approved budget into agreed work packages and fix a baseline weight for each: 25% Enabling & Foundations, 50% Main Structure, 25% MEP, Finishes & Commissioning — total 100%. Weights are agreed in advance and stay fixed, so every later measurement lands on the same yardstick.
 - **Alt text**：Pin showing three project work packages with fixed baseline weights: Enabling and Foundations 25%, Main Structure 50%, MEP Finishes and Commissioning 25%, totalling 100% of project scope.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #PlannedValue #ConstructionEstimating
 
 ### 4. `04.jpeg` — Measure Planned vs. Actual Completion at One Cut-Off
@@ -129,7 +129,7 @@
 - **Pin title**（52 字符，上限 100）：Measure Planned vs. Actual Completion at One Cut-Off
 - **Pin description**（295 字符，上限 500）：At the end of Week 4, measure every work package on the same cut-off date: Enabling & Foundations 80% planned vs 60% actual, Main Structure 26% vs 10%, MEP and Finishes 8% vs 0%. Weights of 25% / 50% / 25% stay fixed. A consistent cut-off date is what makes the next weighted calculation honest.
 - **Alt text**：Three work package cards comparing planned and actual completion at the end of Week 4: 80% vs 60%, 26% vs 10%, and 8% vs 0%.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #ProjectReporting #ConstructionManagement
 
 ### 5. `05.jpeg` — Weighted Progress in Three Lines: 35% Planned vs. 20% Actual
@@ -150,7 +150,7 @@
 - **Pin title**（60 字符，上限 100）：Weighted Progress in Three Lines: 35% Planned vs. 20% Actual
 - **Pin description**（289 字符，上限 500）：Weight × completion = contribution; sum the contributions = project progress. Planned at Week 4: 25% × 80% = 20 pp, 50% × 26% = 13 pp, 25% × 8% = 2 pp → 35%. Actual: 25% × 60% = 15 pp, 50% × 10% = 5 pp, 25% × 0% = 0 → 20%. That 15-point gap is a progress gap on one date, not a time delay.
 - **Alt text**：Calculation tables converting package weights and completion percentages into 35% planned and 20% actual weighted progress at Week 4, with a bar comparison showing a 15 percentage point gap.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #EarnedValue #ConstructionManagement
 
 ### 6. `06.jpeg` — Period Progress vs. Cumulative Progress: Weeks 1 to 4
@@ -171,7 +171,7 @@
 - **Pin title**（53 字符，上限 100）：Period Progress vs. Cumulative Progress: Weeks 1 to 4
 - **Pin description**（295 字符，上限 500）：Period progress is what a single week adds; cumulative progress is the running total. Planned: 3% → +5% = 8% → +10% = 18% → +17% = 35%. Actual: 2% → +3% = 5% → +6% = 11% → +9% = 20%. Week 4 matches the weighted calculation, and an S-curve plots these running totals, never the weekly increments.
 - **Alt text**：Two running-total tables showing weekly period progress accumulating into 35% planned and 20% actual cumulative progress by Week 4.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #PlannedValue #ConstructionManagement
 
 ### 7. `07.jpeg` — The Complete 8-Week Data Series: 100% Planned, 76% Actual
@@ -192,7 +192,7 @@
 - **Pin title**（57 字符，上限 100）：The Complete 8-Week Data Series: 100% Planned, 76% Actual
 - **Pin description**（276 字符，上限 500）：One planned and one actual cumulative value for each reporting week: 3/2, 8/5, 18/11, 35/20, 55/32, 75/47, 90/62, 100/76 in percent. Week 4 and Week 8 are highlighted as the comparison milestones, and every row is a running total aligned to its reporting week — ready to plot.
 - **Alt text**：Eight-week cumulative progress table listing planned and actual values from 3% and 2% in Week 1 to 100% and 76% in Week 8.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #PlannedValue #ConstructionManagement
 
 ### 8. `08.jpeg` — Plot the S-Curve: Planned vs. Actual, Point to Point
@@ -213,7 +213,7 @@
 - **Pin title**（52 字符，上限 100）：Plot the S-Curve: Planned vs. Actual, Point to Point
 - **Pin description**（291 字符，上限 500）：Reporting week on the X-axis, cumulative weighted progress on the Y-axis, both series plotted for every date and connected point to point with no artificial smoothing. The plan climbs to 100% by Week 8 while actual reaches 76%: a 15-point gap at Week 4 widening to 24 points behind baseline.
 - **Alt text**：Eight-week S-curve chart plotting planned cumulative progress from 3% to 100% against actual progress from 2% to 76%, with callouts at Week 4 and Week 8.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #PlannedValue #ConstructionManagement
 
 ### 9. `09.jpeg` — Read the S-Curve Gap Without Over-Reading It
@@ -234,7 +234,7 @@
 - **Pin title**（44 字符，上限 100）：Read the S-Curve Gap Without Over-Reading It
 - **Pin description**（296 字符，上限 500）：Actual below planned means behind baseline at that reporting date: 35% vs 20% at Week 4, 100% vs 76% at Week 8 — a 24-point gap. That is not a 24% delay, 24 days, or a 24% cost overrun. The curve shows variance; explaining it takes work packages, schedule logic, constraints and progress records.
 - **Alt text**：S-curve pin explaining that a 24 percentage-point gap at Week 8 shows variance but not its cause, with gaps flagged at Week 4 and Week 8.
-- **目标链接**：https://theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/how-to-draw-a-construction-s-curve
 - **话题标签**：#ProjectControls #SCurve #ProjectReporting #ConstructionManagement
 
 ---

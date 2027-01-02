@@ -9,7 +9,7 @@
 | 字段 | 值 |
 | --- | --- |
 | slug | `why-do-you-still-not-know-if-a-job-was-profitable` |
-| 正文 URL | https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable |
+| 正文 URL | https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable |
 | title | Why Do You Still Not Know If a Job Was Profitable? |
 | seoTitle | Is That Job Actually Profitable? \| Theseus Workshop |
 | seoDescription | A paid invoice does not prove profit. See how one Job ID links quote, labor, material, and variance records to show what a job actually earned. |
@@ -68,7 +68,7 @@
 - **Pin title**（50 字符，上限 100）：A Paid Invoice Does Not Prove a Job Was Profitable
 - **Pin description**（347 字符，上限 500）：The punch list is cleared, the client signed off, and the final invoice is paid. That confirms revenue — not profit. A completed job can still carry unverified profitability while labour records, material invoices and site delivery tickets sit unlinked. Paid does not equal profit verified until execution costs are connected to that specific job.
 - **Alt text**：Card showing a paid-in-full customer invoice with defined job revenue of 120,000 dollars, three unconnected cost evidence cards for labour records, material invoices and site delivery tickets, and a dashed box where job profitability remains unverified.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #JobProfitability #ProjectControls
 
 ### 2. `02.jpeg` — Having Cost Records Doesn't Mean You Have Job Cost
@@ -89,7 +89,7 @@
 - **Pin title**（50 字符，上限 100）：Having Cost Records Doesn't Mean You Have Job Cost
 - **Pin description**（293 字符，上限 500）：Most contractors already keep quotes, timesheets, material logs and vendor invoices. The disconnect is structural: four separate cost streams with no shared job-level link. Until every record connects to the same job, closeout turns into manual file-hunting and Job Cost stays a question mark.
 - **Alt text**：Diagram showing visible revenue and four separate cost streams — estimate, labour records, material records and purchase records — with broken links pointing to a Job Cost box marked with a question mark and a missing Job ID.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #ProjectControls #ConstructionAccounting
 
 ### 3. `03.jpeg` — An Estimate Sets Expected Cost. It Does Not Measure Actual.
@@ -110,7 +110,7 @@
 - **Pin title**（59 字符，上限 100）：An Estimate Sets Expected Cost. It Does Not Measure Actual.
 - **Pin description**（340 字符，上限 500）：Before work starts, an estimate sets expected material and labour cost from assumed rates and quantities. Once the crew mobilises, field hours expand or contract, material usage shifts with waste and rework, and supplier prices move. The estimate is a benchmark for comparison — actual direct cost can only be captured as execution happens.
 - **Alt text**：Two-panel timeline comparing a pre-execution estimate baseline for material and labour cost with execution reality where field hours, actual material consumption and market purchase rates change, noting actual direct cost is not yet measured.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #Estimating #ProjectControls
 
 ### 4. `04.jpeg` — Give Every Job One ID Before Work Starts
@@ -131,7 +131,7 @@
 - **Pin title**（40 字符，上限 100）：Give Every Job One ID Before Work Starts
 - **Pin description**（349 字符，上限 500）：Assign a unique Job ID before a single hour is worked. Under JOB-2027-001 the estimate holds two baselines: estimated material cost as quantity times material rate, and estimated labour cost as hours times labour rate. Together they lock in a pre-execution direct-cost benchmark for later comparison — the Job ID is a reference, not a cost category.
 - **Alt text**：Baseline card showing unique identifier JOB-2027-001 branching into estimated material cost and estimated labour cost, summing to an estimated direct cost baseline stamped benchmark only pre-execution.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #JobProfitability #ProjectControls
 
 ### 5. `05.jpeg` — Actual Costs Are Created During Execution, Not at Closeout
@@ -152,7 +152,7 @@
 - **Pin title**（58 字符，上限 100）：Actual Costs Are Created During Execution, Not at Closeout
 - **Pin description**（339 字符，上限 500）：Actual job costs arise in the field, not in a closeout summary. An actual labour log ties employee, date, hours and applicable rate to JOB-2027-001. An actual material usage log records quantity consumed and unit cost on the job — not just vendor purchase invoices. Capture them as work happens instead of reconstructing from memory later.
 - **Alt text**：Execution-period diagram with an actual labour log and an actual material usage log, both tagged to JOB-2027-001, showing labour cost as hours times rate and material cost as quantity times unit cost.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #FieldData #ProjectControls
 
 ### 6. `06.jpeg` — One Job ID Connects the Whole Cost Record
@@ -173,7 +173,7 @@
 - **Pin title**（41 字符，上限 100）：One Job ID Connects the Whole Cost Record
 - **Pin description**（341 字符，上限 500）：When every labour and material record carries the same Job ID, three stages line up automatically: the quote sets the estimated direct cost baseline, execution captures actual labour and material tagged to JOB-2027-001, and actual job direct cost aggregates for an estimate-versus-actual comparison. Scope is labour and material direct cost.
 - **Alt text**：Three-stage data chain under shared key JOB-2027-001: quote or estimate baseline, job execution records, and aggregated actual job cost, ending in an estimate-versus-actual comparison.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #JobProfitability #ProjectControls
 
 ### 7. `07.jpeg` — A Cost Overrun Is a Signal. The Driver Explains Why.
@@ -194,7 +194,7 @@
 - **Pin title**（52 字符，上限 100）：A Cost Overrun Is a Signal. The Driver Explains Why.
 - **Pin description**（369 字符，上限 500）：Total variance only says how far actual direct cost drifted from the estimate. The why needs four lenses: labour hours (site delays, rework, weather, productivity), labour rate (overtime, crew mix), material quantity (waste, damage, takeoff error) and material price (supplier hikes, rush ordering). Diagnosis turns a frustrating surprise into a map of what to inspect.
 - **Alt text**：Cost overrun diagnosis matrix splitting total variance into four panels for labour hours, labour rate, material quantity and material price, each listing the dimension, question and drivers.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #CostVariance #ProjectControls
 
 ### 8. `08.jpeg` — Job Direct-Cost Gross Profit Is Not Company Net Profit
@@ -215,7 +215,7 @@
 - **Pin title**（54 字符，上限 100）：Job Direct-Cost Gross Profit Is Not Company Net Profit
 - **Pin description**（306 字符，上限 500）：Job revenue minus tracked actual direct labour and material cost gives job direct-cost gross profit. Divide by revenue and you get direct-cost gross margin. That number measures field execution efficiency — it is not company net profit, which still has to absorb general overhead, SG&A, taxes and interest.
 - **Alt text**：Boundary diagram showing defined job revenue minus tracked actual direct costs yielding job direct-cost gross profit and margin, separated from company-level net profit analysis that includes overhead, SG&A and taxes.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #JobProfitability #GrossMargin
 
 ### 9. `09.jpeg` — One Job Shows an Outcome. Job History Reveals Patterns.
@@ -236,7 +236,7 @@
 - **Pin title**（55 字符，上限 100）：One Job Shows an Outcome. Job History Reveals Patterns.
 - **Pin description**（354 字符，上限 500）：A single margin explains one outcome. Standardised records across completed jobs reveal patterns through four lenses: by job (which projects drifted), by customer (recurring friction or healthy margins), by job type (systemic estimating shortfalls), and by estimator (systematic bias). Comparisons hold only when revenue definitions and cost scope match.
 - **Alt text**：Grid of four analytical lenses — by job, by customer, by job type and by estimator — built on standardised completed job records with a consistency guardrail at the bottom.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #JobProfitability #ConstructionManagement
 
 ### 10. `10.jpeg` — Every Completed Job Should Improve Your Next Estimate
@@ -257,7 +257,7 @@
 - **Pin title**（53 字符，上限 100）：Every Completed Job Should Improve Your Next Estimate
 - **Pin description**（355 字符，上限 500）：A finished job should not just leave a clear record — it should sharpen the next bid. Estimate sets the baseline, execution captures actual labour and materials under one Job ID, profitability and variance explain the gap, and calibrated hours, waste factors and material rates feed the next quote. Close the loop to improve bidding and project selection.
 - **Alt text**：Closed-loop diagram cycling through estimate, execution, actual job cost, profitability and variance analysis and historical data around a verified estimating knowledge library, with management shifts listed below.
-- **目标链接**：https://theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-do-you-still-not-know-if-a-job-was-profitable
 - **话题标签**：#ConstructionJobCosting #JobCosting #JobProfitability #Estimating
 
 ---

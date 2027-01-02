@@ -9,7 +9,7 @@
 | 字段 | 值 |
 | --- | --- |
 | slug | `when-does-a-bid-items-full-amount-enter-the-curve` |
-| 正文 URL | https://theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve |
+| 正文 URL | https://blog.theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve |
 | title | When Should a Bid Item’s Full Amount Enter the Curve? |
 | seoTitle | Bid Item Full Amount: When Does It Enter? \| Theseus Workshop |
 | seoDescription | A completion date is a schedule field, not a recognition rule. Learn how to decide when a bid item's full amount belongs on a construction curve. |
@@ -64,7 +64,7 @@
 - **Pin title**（56 字符，上限 100）：Bid Item, Amount, Completion Date: The Three-Column Trap
 - **Pin description**（324 字符，上限 500）：A row with an item, an amount and a date looks ready to plot: Concrete Work, $X, June 30. Dropping the full $X onto June 30 is a default assumption, not a rule. A completion date is a schedule milestone — before you treat it as the trigger, ask whether it is really the right recognition rule for the curve you are building.
 - **Alt text**：Pin titled The Three-Column Data Problem, showing a bid item, amount and June 30 completion date feeding a default assumption that the full amount enters the curve on June 30.
-- **目标链接**：https://theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
 - **话题标签**：#ProjectControls #BidItems #CashCurve #ConstructionAccounting
 
 ### 2. `02.jpeg` — One Completion Date, Three Different Business Questions
@@ -85,7 +85,7 @@
 - **Pin title**（55 字符，上限 100）：One Completion Date, Three Different Business Questions
 - **Pin description**（314 字符，上限 500）：June 30 is one date with three meanings. For completed bid item value the question is whether the item is complete; for construction progress it is how much work was done; for recognized revenue it is how much revenue can be recognised. The curve's intended measure — not the calendar — decides which rule applies.
 - **Alt text**：Diagram of a June 30 completion date branching into three questions: is the bid item complete, how much work is done, and how much revenue is recognised.
-- **目标链接**：https://theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
 - **话题标签**：#ProjectControls #BidItems #CashCurve #ConstructionAccounting
 
 ### 3. `03.jpeg` — Completed Bid Item Value: Counting Finished Units
@@ -106,7 +106,7 @@
 - **Pin title**（49 字符，上限 100）：Completed Bid Item Value: Counting Finished Units
 - **Pin description**（333 字符，上限 500）：When a curve counts completed bid items, the full unit enters only once its completion rule is met — physical completion and sign-off, internal QA/QC sign-off, or formal client acceptance. Before June 30 the item contributes $0; on June 30 the full $X enters the completed-item total. That total is not earned value, revenue or cash.
 - **Alt text**：Pin titled Completed Bid Item Value showing three completion tests and a timeline where the full $X enters on June 30 only after the completion condition is verified.
-- **目标链接**：https://theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
 - **话题标签**：#ProjectControls #BidItems #CashCurve #ConstructionManagement
 
 ### 4. `04.jpeg` — Construction Progress Must Be Measured Over Time
@@ -127,7 +127,7 @@
 - **Pin title**（48 字符，上限 100）：Construction Progress Must Be Measured Over Time
 - **Pin description**（306 字符，上限 500）：A finish date is an endpoint, not a progress record. One line shows June 30 with no interim measurement, so no progress distribution can be inferred from it. The other shows three reporting dates, each with its own measured progress bar, ending at 100% on June 30. Progress needs period-by-period evidence.
 - **Alt text**：Comparison of an endpoint-only June 30 finish date against measured progress at three reporting dates, showing that a finish date alone reveals no interim work.
-- **目标链接**：https://theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
 - **话题标签**：#ProjectControls #BidItems #CashCurve #ConstructionManagement
 
 ### 5. `05.jpeg` — Recognized Revenue Is Not Automatic on Completion
@@ -148,7 +148,7 @@
 - **Pin title**（49 字符，上限 100）：Recognized Revenue Is Not Automatic on Completion
 - **Pin description**（341 字符，上限 500）：Construction completion and revenue recognition are not the same event. Three checks decide revenue timing: what the contract obliges you to deliver, whether control transfers at a point in time or over time, and which accounting policy applies — cost-to-cost, milestone or units delivered. Confirm the basis before building a revenue curve.
 - **Alt text**：Pin listing three revenue recognition checks: contractual performance obligations, point in time versus over time, and applicable accounting policy.
-- **目标链接**：https://theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
 - **话题标签**：#ProjectControls #BidItems #RevenueRecognition #ConstructionAccounting
 
 ### 6. `06.jpeg` — Three Interpretations of One Completion Date (Matrix)
@@ -169,7 +169,7 @@
 - **Pin title**（53 字符，上限 100）：Three Interpretations of One Completion Date (Matrix)
 - **Pin description**（343 字符，上限 500）：The same June 30 date plays a different role in each measure. Completed bid item value: the date can trigger the full item value once completion is defined. Construction progress: endpoint reference only, interim progress must be measured. Recognised revenue: a contextual fact, never an automatic trigger. Different logic, different evidence.
 - **Alt text**：Comparison matrix of three interpretations of a single June 30 completion date: completed bid item value, construction progress and recognised revenue, with role, required evidence and common mistakes.
-- **目标链接**：https://theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
 - **话题标签**：#ProjectControls #BidItems #CashCurve #ConstructionAccounting
 
 ### 7. `07.jpeg` — The Three-Question Test Before You Build the Curve
@@ -190,7 +190,7 @@
 - **Pin title**（50 字符，上限 100）：The Three-Question Test Before You Build the Curve
 - **Pin description**（332 字符，上限 500）：Before any formula: what are you measuring, what makes the value enter the curve, and what evidence supports that rule? Map each answer to an owner — project manager, project controls, contract administrator. All three answered means ready for modelling; any one missing means clarification required. Define first, calculate second.
 - **Alt text**：Decision pin listing three questions: what the curve measures, what makes value enter the curve, and what evidence supports the rule, with owner matrix and ready-for-modelling test.
-- **目标链接**：https://theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
+- **目标链接**：https://blog.theseusworkshop.com/blog/when-does-a-bid-items-full-amount-enter-the-curve
 - **话题标签**：#ProjectControls #BidItems #CashCurve #ProjectReporting
 
 ---

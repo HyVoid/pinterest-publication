@@ -9,7 +9,7 @@
 | 字段 | 值 |
 | --- | --- |
 | slug | `why-didnt-your-cash-curve-change` |
-| 正文 URL | https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change |
+| 正文 URL | https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change |
 | title | You Changed the Project Schedule. Why Didn't Your Cash Curve Change? |
 | seoTitle | Make a Cash Curve Follow Your Schedule \| Theseus Workshop |
 | seoDescription | Learn why a construction cash curve breaks when schedule dates move, and how a four-layer model keeps planned value aligned with the project schedule. |
@@ -68,7 +68,7 @@
 - **Pin title**（44 字符，上限 100）：Three Documents. One Project. Do They Match?
 - **Pin description**（323 字符，上限 500）：At baseline a $120,000 project speaks through three documents: bid items (Site Prep $20,000, Concrete $60,000, Mechanical $40,000), the project schedule (April, May–June, July) and the cash curve ($20k, $30k, $30k, $40k). Scope, timing and value distribution must tell the same story — or nothing downstream will reconcile.
 - **Alt text**：Pin showing three aligned baseline documents for a $120,000 project: bid items, a project schedule from April to July, and a cash curve distributing the same value.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ConstructionFinance #ConstructionManagement
 
 ### 2. `02.jpeg` — Your Schedule Changed. Why Didn't Your Curve?
@@ -89,7 +89,7 @@
 - **Pin title**（45 字符，上限 100）：Your Schedule Changed. Why Didn't Your Curve?
 - **Pin description**（317 字符，上限 500）：Concrete Work slips from May–June to June–July, but the hardcoded monthly values stay at $20k, $30k, $30k, $40k. May now carries $30,000 with no work scheduled; July carries $40,000 for double the work. Static monthly tables and unlinked worksheets hide schedule shifts — the curve has to recalculate, not be retyped.
 - **Alt text**：Before-and-after pin showing Concrete Work delayed from May–June to June–July while the monthly values and cumulative S-curve stay frozen at $20,000, $30,000, $30,000 and $40,000.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ScheduleManagement #ExcelTips
 
 ### 3. `03.jpeg` — A Chart Cannot Read Your Schedule (Disconnected Data)
@@ -110,7 +110,7 @@
 - **Pin title**（53 字符，上限 100）：A Chart Cannot Read Your Schedule (Disconnected Data)
 - **Pin description**（295 字符，上限 500）：A chart only displays numbers you gave it. Bid items, schedule dates and a hardcoded monthly table sit in isolation, so moving a date never reaches the curve. Wire the layers instead: bid items plus schedule plus allocation rules feed formula-driven monthly values, and the curve updates itself.
 - **Alt text**：Two-panel pin contrasting disconnected data, where schedule dates and a hardcoded monthly table never reach the chart, with a connected model feeding a dynamic value curve.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ExcelArchitecture #ScheduleManagement
 
 ### 4. `04.jpeg` — Four Layers of One Connected Cash Curve Model
@@ -131,7 +131,7 @@
 - **Pin title**（45 字符，上限 100）：Four Layers of One Connected Cash Curve Model
 - **Pin description**（336 字符，上限 500）：Bid items hold the values: $20k, $60k, $40k, total $120,000. The schedule holds the timing: April, May–June, July. Allocation rules hold the logic: $60,000 over two months = $30,000 each. Layer four is calculated output — $20k, $30k, $30k, $40k and a cumulative $20k → $50k → $80k → $120k. Inputs are maintained; outputs are calculated.
 - **Alt text**：Four-layer model diagram: bid items, project schedule and allocation rules feeding calculated monthly values and a cumulative S-curve of $20k to $120k.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ExcelArchitecture #FinancialModeling
 
 ### 5. `05.jpeg` — Change One Schedule Input, Keep Every Contract Value
@@ -152,7 +152,7 @@
 - **Pin title**（52 字符，上限 100）：Change One Schedule Input, Keep Every Contract Value
 - **Pin description**（292 字符，上限 500）：Move Concrete Work one month — May–June becomes June–July — and touch nothing else. Duration stays two months, the $60,000 item value stays put, and the project total stays $120,000. One date change, one variable: this is the cleanest test of whether your cash curve is truly schedule-driven.
 - **Alt text**：Baseline and shifted schedule tables for a $120,000 project where Concrete Work moves one month from May–June to June–July while contract values stay unchanged.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ScheduleManagement #ExcelTips
 
 ### 6. `06.jpeg` — Same $120,000 Contract, New Monthly Distribution
@@ -173,7 +173,7 @@
 - **Pin title**（48 字符，上限 100）：Same $120,000 Contract, New Monthly Distribution
 - **Pin description**（310 字符，上限 500）：After a one-month delay: May drops from $30,000 to $0, July rises from $40,000 to $70,000 (+75%), and the cumulative curve sags from $80,000 to $50,000 by June before both meet at $120,000 in July. The contract value never moved — only the distribution did. This is value of work scheduled, not bank cash flow.
 - **Alt text**：Reconciled table and chart comparing original and updated monthly and cumulative values after a one-month Concrete Work delay on a $120,000 project.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ExcelArchitecture #ConstructionFinance
 
 ### 7. `07.jpeg` — Period Value vs. Cumulative Value: Two Views, One Shift
@@ -194,7 +194,7 @@
 - **Pin title**（55 字符，上限 100）：Period Value vs. Cumulative Value: Two Views, One Shift
 - **Pin description**（281 字符，上限 500）：Period value answers what is scheduled this month: $20k, $0, $30k, $70k after the delay. Cumulative value answers what has accumulated: $20k, $20k, $50k, $120k. Period bars expose the May trough and the July peak in workload; the S-curve shows how far the baseline slipped by June.
 - **Alt text**：Two charts of the same one-month delay: monthly period values showing May at $0 and July at $70,000, and cumulative S-curves lagging to $50,000 by June.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ProjectReporting #ConstructionFinance
 
 ### 8. `08.jpeg` — Work Value Is Not the Same as Cash Movement
@@ -215,7 +215,7 @@
 - **Pin title**（43 字符，上限 100）：Work Value Is Not the Same as Cash Movement
 - **Pin description**（341 字符，上限 500）：Bid items, schedule and allocation rules produce planned value of work. Turning that into bank cash needs five more clocks: billing milestones and progress claims, approval periods, Net 30/60 invoice terms, 5–10% retention, and subcontractor payment timing. A dynamic value curve is a necessary foundation, not a complete cash flow forecast.
 - **Alt text**：Boundary diagram separating schedule-driven planned value from actual bank cash flow, listing five cash timing factors such as approval periods, payment terms and retention holdbacks.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #CashFlow #ConstructionAccounting
 
 ### 9. `09.jpeg` — Can Your Curve Pass These Four Integrity Checks?
@@ -236,7 +236,7 @@
 - **Pin title**（48 字符，上限 100）：Can Your Curve Pass These Four Integrity Checks?
 - **Pin description**（313 字符，上限 500）：Test your model: shift one bid item forward a month and confirm the curve recalculates while the total holds at $120,000. Check that every monthly cell references upstream inputs — zero typed numbers. Reconcile monthly values to total contract value. And label the axis Planned Value, never Actual Bank Cash Flow.
 - **Alt text**：Checklist pin with four integrity checks for a schedule-driven curve: the one-month shift test, the zero-hardcode check, the reconciliation check and the label audit.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ExcelArchitecture #ProjectReporting
 
 ### 10. `10.jpeg` — A Chart Shows Numbers. A Connected Model Aligns Them
@@ -257,7 +257,7 @@
 - **Pin title**（52 字符，上限 100）：A Chart Shows Numbers. A Connected Model Aligns Them
 - **Pin description**（369 字符，上限 500）：An approved schedule change flows through bid items, project schedule and allocation rules into calculated monthly values, a dynamic cumulative curve and finally project value visibility. Changes trigger recalculation; the curve updates instantly. A reliable project curve does not freeze the plan at Day 1 — it absorbs approved changes without breaking the arithmetic.
 - **Alt text**：Connected model flow from an approved schedule change through bid items, project schedule, allocation rules, monthly values and a dynamic S-curve to project value visibility.
-- **目标链接**：https://theseusworkshop.com/blog/why-didnt-your-cash-curve-change
+- **目标链接**：https://blog.theseusworkshop.com/blog/why-didnt-your-cash-curve-change
 - **话题标签**：#ProjectControls #CashCurve #ExcelArchitecture #ConstructionFinance
 
 ---

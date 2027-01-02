@@ -9,7 +9,7 @@
 | 字段 | 值 |
 | --- | --- |
 | slug | `what-is-an-assembly-in-construction-estimating` |
-| 正文 URL | https://theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating |
+| 正文 URL | https://blog.theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating |
 | title | What Is an Assembly in Construction Estimating? (And How It Connects BOQ to Cost) |
 | seoTitle | What Is an Assembly in Estimating? \| Theseus Workshop |
 | seoDescription | A Cost Library stores what resources cost; an assembly defines how much of each resource one unit of work needs. See how BOQ, assembly, and rates connect. |
@@ -64,7 +64,7 @@
 - **Pin title**（46 字符，上限 100）：Why a Cost Library Still Cannot Price a Tender
 - **Pin description**（325 字符，上限 500）：Unit prices alone cannot price a BOQ line. A cost library tells you what concrete, rebar, labour and a pump cost per unit; a tender BOQ only says what work is required and how much. The missing layer is resource quantities per unit of work. Without it, every tender forces the estimator to rebuild the resource logic by hand.
 - **Alt text**：Diagram showing a cost library of unit rates and a tender BOQ concrete slab line separated by a dashed pricing gap labelled missing resource quantities per unit of work.
-- **目标链接**：https://theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
+- **目标链接**：https://blog.theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
 - **话题标签**：#ConstructionEstimating #BOQ #CostLibrary #EstimatingAssemblies
 
 ### 2. `02.jpeg` — What a BOQ Describes vs. What a Cost Library Stores
@@ -85,7 +85,7 @@
 - **Pin title**（51 字符，上限 100）：What a BOQ Describes vs. What a Cost Library Stores
 - **Pin description**（302 字符，上限 500）：A BOQ item defines the work scope and quantity; a cost library stores resource descriptions and unit prices. Each answers a different question and neither tells you what resources, or how much of each, one unit of work consumes. That unanswered question is exactly the gap an estimating assembly fills.
 - **Alt text**：Side-by-side cards comparing a BOQ item, which defines work scope and quantity, with a cost library, which stores resource descriptions and unit prices, and the unanswered question between them.
-- **目标链接**：https://theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
+- **目标链接**：https://blog.theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
 - **话题标签**：#ConstructionEstimating #BOQ #CostLibrary #EstimatingAssemblies
 
 ### 3. `03.jpeg` — An Assembly Is a Resource Recipe for One Unit of Work
@@ -106,7 +106,7 @@
 - **Pin title**（53 字符，上限 100）：An Assembly Is a Resource Recipe for One Unit of Work
 - **Pin description**（353 字符，上限 500）：An estimating assembly groups material, labour, equipment and other inputs under one parent work item, and attaches a consumption quantity or productivity rate to each. One unit of concrete slab becomes concrete, rebar, formwork, crew hours and pump time. A flat list of resource names is not an assembly until every input is tied to one unit of output.
 - **Alt text**：Diagram of one unit of concrete slab work breaking into material, labour, equipment and other resources with the key indicator for each, labelled resource recipe.
-- **目标链接**：https://theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
+- **目标链接**：https://blog.theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
 - **话题标签**：#ConstructionEstimating #BOQ #ResourcePlanning #EstimatingAssemblies
 
 ### 4. `04.jpeg` — How BOQ, Assembly and Cost Library Build Direct Cost
@@ -127,7 +127,7 @@
 - **Pin title**（52 字符，上限 100）：How BOQ, Assembly and Cost Library Build Direct Cost
 - **Pin description**（335 字符，上限 500）：The flow is four steps: BOQ item gives the work quantity, the assembly turns it into resource quantities, and the cost library prices them. Direct cost equals the sum of resource quantity times resource rate. It is a calculation base, not the final tender price, which still carries indirects, waste, risk, site adjustments and margin.
 - **Alt text**：Four-step flow from a BOQ item through an assembly and resource quantities to a cost library, ending in a direct cost base formula with indirects, risk and margin noted outside.
-- **目标链接**：https://theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
+- **目标链接**：https://blog.theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
 - **话题标签**：#ConstructionEstimating #BOQ #DirectCost #EstimatingAssemblies
 
 ### 5. `05.jpeg` — Six Components That Separate an Assembly From a Material List
@@ -148,7 +148,7 @@
 - **Pin title**（61 字符，上限 100）：Six Components That Separate an Assembly From a Material List
 - **Pin description**（373 字符，上限 500）：A material list is not an assembly. Six dimensions make one work: resource composition, consumption quantity, productivity, unit of measure, applicable scope and assumptions. Each has a failure mode when omitted, from incomplete cost build-up to silent unit mismatches to incorrect reuse. They need not sit in one spreadsheet row, but each must be explicit and inspectable.
 - **Alt text**：Two by three grid of six estimating assembly dimensions, each paired with the risk of omitting it, from resource composition to assumptions.
-- **目标链接**：https://theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
+- **目标链接**：https://blog.theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
 - **话题标签**：#ConstructionEstimating #BOQ #EstimatingAssemblies #CostLibrary
 
 ### 6. `06.jpeg` — Why Identical BOQ Items Rarely Share One Universal Assembly
@@ -169,7 +169,7 @@
 - **Pin title**（59 字符，上限 100）：Why Identical BOQ Items Rarely Share One Universal Assembly
 - **Pin description**（365 字符，上限 500）：Two tenders can both list Concrete Slab and still need completely different assemblies. A ground slab is direct access, light mesh, minimal edge formwork; a suspended slab needs rebar cages, shoring and falsework, elevated pumping and specialised access. Thickness, reinforcement, grade, pour method, site access and scope boundaries each shift the resource recipe.
 - **Alt text**：Decision boundary diagram showing one BOQ item, Concrete Slab, branching into a standard ground slab assembly and a heavily reinforced suspended slab assembly with six reasons the recipe changes.
-- **目标链接**：https://theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
+- **目标链接**：https://blog.theseusworkshop.com/blog/what-is-an-assembly-in-construction-estimating
 - **话题标签**：#ConstructionEstimating #BOQ #EstimatingAssemblies #TenderEstimating
 
 ---

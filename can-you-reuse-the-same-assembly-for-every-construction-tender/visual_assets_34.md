@@ -9,7 +9,7 @@
 | 字段 | 值 |
 | --- | --- |
 | slug | `can-you-reuse-the-same-assembly-for-every-construction-tender` |
-| 正文 URL | https://theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender |
+| 正文 URL | https://blog.theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender |
 | title | Can You Reuse the Same Assembly for Every Construction Tender? |
 | seoTitle | Reuse the Same Assembly on Every Tender? \| Theseus Workshop |
 | seoDescription | A BOQ description rarely proves an assembly fits a new tender. Check specifications, resources, productivity, and site conditions before reusing it. |
@@ -23,7 +23,7 @@
 | 项目 | 内容 |
 | --- | --- |
 | 图片目录 | 本地 `34/` ↔ 仓库 `can-you-reuse-the-same-assembly-for-every-construction-tender/`（同名文件一一对应） |
-| 数量 / 规格 | 7 张，1728×2304（3:4 竖版），JPEG，约 1.7–2.0 MB/张 |
+| 数量 / 规格 | 7 张，1728×2304（3:4 竖版），JPEG，约 1.7–2.0 MB/张（`01.jpeg` 为重新导出的小体积版，约 0.5 MB） |
 | 版式特征 | THESEUS WORKSHOP · BRAND JOURNAL 信笺版式：左上圆标 + 右上角 0n — 主题角标；图内标题上印有 SECTION n 小节标，与正文 7 节一一对应；仅第 6 张（第 6 节）为无 SECTION 顶标的纯步骤清单版式。 |
 | 发布仓库 | https://github.com/HyVoid/pinterest-publication → `can-you-reuse-the-same-assembly-for-every-construction-tender/` |
 | 图片直链 | `https://raw.githubusercontent.com/HyVoid/pinterest-publication/main/can-you-reuse-the-same-assembly-for-every-construction-tender/<nn>.jpeg` |
@@ -65,7 +65,7 @@
 - **Pin title**（53 字符，上限 100）：Same BOQ Item, Same Assembly? Verify Before You Reuse
 - **Pin description**（348 字符，上限 500）：Two tenders can carry the exact same BOQ line — Concrete Slab — and still need different estimating assumptions. A BOQ description is a summary label for commercial grouping and measurement, not proof that the work, the specifications or the resources match. Treat the matching label as a cue to verify, not a licence to copy a historical assembly.
 - **Alt text**：Infographic comparing simplified Tender A and Tender B BOQ extracts that both list Concrete Slab, both pointing at one historical Concrete Slab assembly marked Reuse? Verify First.
-- **目标链接**：https://theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
+- **目标链接**：https://blog.theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
 - **话题标签**：#ConstructionEstimating #BOQ #AssemblyReuse #TenderEstimating
 
 ### 2. `02.jpeg` — Same BOQ Label, Different Concrete Volume: 150 mm vs 200 mm
@@ -86,7 +86,7 @@
 - **Pin title**（59 字符，上限 100）：Same BOQ Label, Different Concrete Volume: 150 mm vs 200 mm
 - **Pin description**（354 字符，上限 500）：The same BOQ line can hide different specifications. At 150 mm, 1 m² of slab needs 0.15 m³ of concrete; at 200 mm it needs 0.20 m³ — 0.05 m³ more per square metre, a 33.3% jump in concrete volume. Copy the historical assembly and you underprice the concrete before a single labour hour is counted. Read the drawings and specifications, not the BOQ label.
 - **Alt text**：Cross-section comparison of two concrete slabs: Tender A at 150 mm with 0.15 cubic metres of concrete per square metre and Tender B at 200 mm with 0.20 cubic metres, highlighting a 33.3 percent concrete volume increase.
-- **目标链接**：https://theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
+- **目标链接**：https://blog.theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
 - **话题标签**：#ConstructionEstimating #BOQ #ConcreteWorks #AssemblyReuse
 
 ### 3. `03.jpeg` — One Specification Change, Five Resource Checks
@@ -107,7 +107,7 @@
 - **Pin title**（46 字符，上限 100）：One Specification Change, Five Resource Checks
 - **Pin description**（349 字符，上限 500）：Thicken a slab from 150 mm to 200 mm and the concrete row is only the first thing that moves. Re-check concrete volume and grade, reinforcement, formwork, labor and equipment. An estimating assembly is an interconnected resource model, not a flat material list — a single scope change leaves several resource assumptions to re-verify before pricing.
 - **Alt text**：Flow diagram from a slab specification change of 150 mm to 200 mm branching into five resource checks for concrete, reinforcement, formwork, labor and equipment.
-- **目标链接**：https://theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
+- **目标链接**：https://blog.theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
 - **话题标签**：#ConstructionEstimating #BOQ #ResourcePlanning #AssemblyReuse
 
 ### 4. `04.jpeg` — Same Drawings, Different Site Costs: Open vs Restricted Access
@@ -128,7 +128,7 @@
 - **Pin title**（62 字符，上限 100）：Same Drawings, Different Site Costs: Open vs Restricted Access
 - **Pin description**（411 字符，上限 500）：Identical slab specifications and quantities can still price differently on site. With open access, trucks reach the pour zone and material flows straight to the work area. On a congested urban site, double handling and a restricted pump reach change labour productivity and equipment set-up — while the slab design stays the same. Price site conditions as project-level adjustments, not as new base assemblies.
 - **Alt text**：Two-panel comparison of Site A with open access and Site B with restricted access, showing how material handling, labour productivity and equipment arrangement differ while slab specifications stay identical.
-- **目标链接**：https://theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
+- **目标链接**：https://blog.theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
 - **话题标签**：#ConstructionEstimating #SiteLogistics #BOQ #AssemblyReuse
 
 ### 5. `05.jpeg` — Reuse the Structure, Verify the Inputs: Two Layers of an Assembly
@@ -149,7 +149,7 @@
 - **Pin title**（65 字符，上限 100）：Reuse the Structure, Verify the Inputs: Two Layers of an Assembly
 - **Pin description**（468 字符，上限 500）：A reusable assembly has two layers. What carries forward: resource components, calculation logic, standard units and historical consumption basis. What must be re-verified every tender: scope and specifications, consumption quantities, labour productivity, equipment requirements, and site conditions. Route each difference accordingly — thickness to consumption, access limits to productivity or logistics adjustments, a changed construction method to a new assembly.
 - **Alt text**：Two-layer diagram separating the reusable structure of an estimating assembly from project-specific inputs to review, with a routing principle for where each difference should go.
-- **目标链接**：https://theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
+- **目标链接**：https://blog.theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
 - **话题标签**：#ConstructionEstimating #AssemblyReuse #BOQ #TenderEstimating
 
 ### 6. `06.jpeg` — Four Checks Before Assembly Reuse
@@ -170,7 +170,7 @@
 - **Pin title**（33 字符，上限 100）：Four Checks Before Assembly Reuse
 - **Pin description**（349 字符，上限 500）：Before reusing a saved assembly on a new tender, run four checks in order: Scope match, Specification match, Resource match and Productivity match. If all four align, reuse the verified baseline with its assumptions written down. If one differs, adjust the affected inputs, apply project-level factors, or select a different assembly before pricing.
 - **Alt text**：Four sequential pre-reuse checks — Scope Match, Specification Match, Resource Match and Productivity Match — leading to either a verified baseline or divergence found with adjustments before pricing.
-- **目标链接**：https://theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
+- **目标链接**：https://blog.theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
 - **话题标签**：#ConstructionEstimating #BOQ #AssemblyReuse #TenderEstimating
 
 ### 7. `07.jpeg` — Standardization Makes Differences Visible and Manageable
@@ -191,7 +191,7 @@
 - **Pin title**（56 字符，上限 100）：Standardization Makes Differences Visible and Manageable
 - **Pin description**（406 字符，上限 500）：A validated concrete slab assembly can serve three project applications without cloning your library. Standard conditions reuse the baseline; a thickened 200 mm specification adjusts consumption and re-verifies resources; restricted site access adds site-level productivity and equipment adjustments. Standardization is a reference note: it makes each difference visible and measurable against known logic.
 - **Alt text**：One validated concrete slab assembly branching into three verified project applications: standard conditions, a thickened 200 mm specification with 33.3 percent more concrete, and restricted site access with productivity adjustments.
-- **目标链接**：https://theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
+- **目标链接**：https://blog.theseusworkshop.com/blog/can-you-reuse-the-same-assembly-for-every-construction-tender
 - **话题标签**：#ConstructionEstimating #BOQ #AssemblyReuse #Standardization
 
 ---

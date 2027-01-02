@@ -9,7 +9,7 @@
 | 字段 | 值 |
 | --- | --- |
 | slug | `map-bid-items-to-project-timeline` |
-| 正文 URL | https://theseusworkshop.com/blog/map-bid-items-to-project-timeline |
+| 正文 URL | https://blog.theseusworkshop.com/blog/map-bid-items-to-project-timeline |
 | title | You Have Bid Items and Completion Dates. Why That Still Cannot Build a Project Timeline |
 | seoTitle | Map Bid Items to a Project Timeline \| Theseus Workshop |
 | seoDescription | Have a list of construction bid items, contract amounts, and completion dates? Learn three business rules to define before mapping values to a timeline. |
@@ -62,7 +62,7 @@
 - **Pin title**（56 字符，上限 100）：A Completion Date Is Only an Endpoint, Not a Work Window
 - **Pin description**（293 字符，上限 500）：Put Concrete Work ($60,000) on a timeline and you can pin exactly one point: June 30. Everything to the left stays blank. When does the work start? How long does it last? Is it continuous or phased? A cutoff date is not a work window — and a value curve cannot be drawn from an endpoint alone.
 - **Alt text**：Timeline pin showing a Concrete Work bid item worth $60,000 anchored only at a June 30 completion date, with open questions about start date, duration and phasing.
-- **目标链接**：https://theseusworkshop.com/blog/map-bid-items-to-project-timeline
+- **目标链接**：https://blog.theseusworkshop.com/blog/map-bid-items-to-project-timeline
 - **话题标签**：#ProjectControls #BidItems #ValueAllocation #ConstructionManagement
 
 ### 2. `02.jpeg` — Same $60,000, Same Window, Two Different Allocations
@@ -83,7 +83,7 @@
 - **Pin title**（52 字符，上限 100）：Same $60,000, Same Window, Two Different Allocations
 - **Pin description**（278 字符，上限 500）：Concrete Work runs April to June with $60,000 attached. Completion-based allocation puts $0 in April, $0 in May and $60,000 in June. Time-based linear allocation puts $20,000 in each month. Same item, same window, same total — a time window does not define a value distribution.
 - **Alt text**：Two bar panels for a $60,000 Concrete Work item across April to June: completion-based allocation showing $0, $0, $60,000 and linear allocation showing $20,000 each month.
-- **目标链接**：https://theseusworkshop.com/blog/map-bid-items-to-project-timeline
+- **目标链接**：https://blog.theseusworkshop.com/blog/map-bid-items-to-project-timeline
 - **话题标签**：#ProjectControls #BidItems #ValueAllocation #ConstructionAccounting
 
 ### 3. `03.jpeg` — One Bid Item, Three Allocation Models, Three Results
@@ -104,7 +104,7 @@
 - **Pin title**（52 字符，上限 100）：One Bid Item, Three Allocation Models, Three Results
 - **Pin description**（313 字符，上限 500）：Concrete Work, $60,000, April to June. Completion-based: $0, $0, $60,000 — fits a delivery milestone. Time-based linear: $20,000 each month — a rough estimate when sequencing is unknown. Progress-based: $10,000, $20,000, $30,000 — a baseline that reflects ramp-up. Same total, three very different monthly curves.
 - **Alt text**：Comparison of three allocation models for a $60,000 Concrete Work item: completion-based, time-based linear and progress-based, each showing monthly values and the situation where the rule fits.
-- **目标链接**：https://theseusworkshop.com/blog/map-bid-items-to-project-timeline
+- **目标链接**：https://blog.theseusworkshop.com/blog/map-bid-items-to-project-timeline
 - **话题标签**：#ProjectControls #BidItems #ValueAllocation #ConstructionManagement
 
 ### 4. `04.jpeg` — Three Rules to Define Before Opening Excel
@@ -125,7 +125,7 @@
 - **Pin title**（42 字符，上限 100）：Three Rules to Define Before Opening Excel
 - **Pin description**（330 字符，上限 500）：Before mapping contract amounts onto calendar columns, settle three rules: the work period (the real start and finish), the date meaning (contract milestone or planned physical completion), and the allocation rule (completion, time or progress). Rules first, spreadsheet second — the output is a structured monthly value timeline.
 - **Alt text**：Flow of three business rules to settle before building a timeline: define the work period, confirm the date meaning and choose an allocation rule, leading to a structured monthly value timeline.
-- **目标链接**：https://theseusworkshop.com/blog/map-bid-items-to-project-timeline
+- **目标链接**：https://blog.theseusworkshop.com/blog/map-bid-items-to-project-timeline
 - **话题标签**：#ProjectControls #BidItems #ValueAllocation #ExcelTips
 
 ### 5. `05.jpeg` — Completion Date ≠ Invoice Date ≠ Cash Receipt Date
@@ -146,7 +146,7 @@
 - **Pin title**（50 字符，上限 100）：Completion Date ≠ Invoice Date ≠ Cash Receipt Date
 - **Pin description**（282 字符，上限 500）：Work timing, billing timing and cash timing are three different clocks. Concrete work performed in June is certified and invoiced in July, and cash arrives in August — minus retention withheld. A value allocation timeline stops at planned value; it is not a bank cash flow forecast.
 - **Alt text**：Three-stage time-lag diagram showing work completed in June, certified and invoiced in July, and cash collected in August with retention withheld.
-- **目标链接**：https://theseusworkshop.com/blog/map-bid-items-to-project-timeline
+- **目标链接**：https://blog.theseusworkshop.com/blog/map-bid-items-to-project-timeline
 - **话题标签**：#ProjectControls #BidItems #CashFlow #ConstructionAccounting
 
 ---
